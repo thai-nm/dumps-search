@@ -37,6 +37,12 @@
       "title": "Exam AWS Certified Cloud Practitioner CLF‑C02 topic 1 question #QUESTION discussion",
       "keyword": "Exam AWS Certified Cloud Practitioner CLF‑C02 topic 1 question #QUESTION discussion",
       "url_substring": "aws-certified-cloud-practitioner-clf-c02"
+    },
+    {
+      "exam": "gcp-pcde-01",
+      "title": "Exam Professional Cloud DevOps Engineer topic 1 question #QUESTION discussion",
+      "keyword": "Exam Professional Cloud DevOps Engineer topic 1 question #QUESTION discussion",
+      "url_substring": "exam-professional-cloud-devops-engineer"
     }
   ]
 }

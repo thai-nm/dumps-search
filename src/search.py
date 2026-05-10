@@ -55,8 +55,7 @@ class SearchEngine:
                     DDGS().text(
                         query,
                         max_results=self.max_results,
-                        safesearch="off",
-                        backend="google",
+                        backend="yandex",
                     )
                 )
 
